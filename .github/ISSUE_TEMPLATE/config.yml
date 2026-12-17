@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://fabroq.com/security
+    about: Please write to security@fabroq.com and do not open a public issue.
+  - name: Something you bought, or your account
+    url: https://fabroq.com
+    about: Write to contact@fabroq.com with the name of the product.

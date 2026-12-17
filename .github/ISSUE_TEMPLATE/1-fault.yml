@@ -1,0 +1,34 @@
+name: Something does not work
+description: Tell us about a fault in this tool
+title: "Fault: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. Please leave out passwords, keys and private data. A security problem goes to security@fabroq.com, not here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you see, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it ourselves?
+      description: A small invented example helps most.
+      placeholder: |
+        1. Open ...
+        2. Paste ...
+        3. Press ...
+  - type: input
+    id: version
+    attributes:
+      label: Version, or the address of the page
+  - type: input
+    id: where
+    attributes:
+      label: Browser or editor, and your system
+      placeholder: Firefox on Windows 11
